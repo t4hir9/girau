@@ -15,12 +15,12 @@ const fadeUp = {
 const programs = [
   {
     label: "Ages 2–5",
-    level: "Nursery School",
+    level: "Early Years & Nursery",
     image: "/images/nursery.png",
     tag: "Early Childhood",
     color: "bg-[#5AB8E8]",
-    desc: "A nurturing, play-based environment that cultivates foundational skills in literacy, numeracy, social interaction, and creative expression. Our Nursery programme sets the tone for a lifelong love of learning.",
-    highlights: ["Child-centred learning", "Phonics & early literacy", "Creative play & arts", "Outdoor exploration", "Social & emotional skills"],
+    desc: "A nurturing, play-based environment that cultivates foundational skills in literacy, numeracy, social interaction, and creative expression. Our Early Years programme sets the tone for a lifelong love of learning — complemented by our Islamiyya section which builds character, values, and spiritual grounding.",
+    highlights: ["Child-centred learning", "Phonics & early literacy", "Creative play & arts", "Outdoor exploration", "Islamiyya & character education"],
   },
   {
     label: "Ages 6–11",

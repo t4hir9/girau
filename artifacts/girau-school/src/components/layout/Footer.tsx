@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { MapPin, Phone, Mail, Facebook, Twitter, Instagram, Linkedin } from "lucide-react";
+import { MapPin, Phone, Mail, Facebook, Instagram } from "lucide-react";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -22,17 +22,14 @@ export function Footer() {
               A prestigious international school in Kaduna offering a world-class education grounded in excellence, character, and community.
             </p>
             <div className="flex gap-4">
-              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition-colors">
+              <a href="https://www.facebook.com/girau.school/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition-colors">
                 <Facebook size={18} />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition-colors">
-                <Twitter size={18} />
-              </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition-colors">
+              <a href="https://www.instagram.com/girau_intl_school/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition-colors">
                 <Instagram size={18} />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition-colors">
-                <Linkedin size={18} />
+              <a href="https://www.tiktok.com/@girauinternationalschool" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-accent transition-colors">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.27 8.27 0 0 0 4.83 1.54V6.77a4.85 4.85 0 0 1-1.06-.08z"/></svg>
               </a>
             </div>
           </div>
@@ -75,15 +72,15 @@ export function Footer() {
             <ul className="space-y-4">
               <li className="flex gap-3">
                 <MapPin className="text-accent shrink-0" size={20} />
-                <span className="text-gray-300 text-sm">123 Education Avenue, GRA<br />Kaduna, Nigeria</span>
+                <span className="text-gray-300 text-sm">Plot 283621, Road B, Beside MPH Estate<br />Millennium City, Kaduna, Nigeria</span>
               </li>
               <li className="flex gap-3">
                 <Phone className="text-accent shrink-0" size={20} />
-                <span className="text-gray-300 text-sm">+234 (0) 800 123 4567<br />+234 (0) 800 123 4568</span>
+                <span className="text-gray-300 text-sm">+234 706 776 4310</span>
               </li>
               <li className="flex gap-3">
                 <Mail className="text-accent shrink-0" size={20} />
-                <span className="text-gray-300 text-sm">admissions@girauschool.com<br />info@girauschool.com</span>
+                <span className="text-gray-300 text-sm">girauinternationalschool@gmail.com</span>
               </li>
             </ul>
           </div>

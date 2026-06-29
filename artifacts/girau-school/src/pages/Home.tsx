@@ -54,9 +54,9 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 divide-x divide-gray-100">
             {[
-              { number: "25+", label: "Years of Excellence" },
-              { number: "1,200", label: "Enrolled Students" },
-              { number: "100%", label: "University Placement" },
+              { number: "300+", label: "Enrolled Students" },
+              { number: "Cat. A", label: "State Quality Rating" },
+              { number: "4", label: "Academic Programmes" },
               { number: "40+", label: "Extracurriculars" }
             ].map((stat, i) => (
               <motion.div 

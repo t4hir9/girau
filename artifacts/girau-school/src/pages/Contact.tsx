@@ -17,17 +17,17 @@ const info = [
   {
     icon: <MapPin size={24} className="text-accent" />,
     title: "Our Location",
-    lines: ["123 Education Avenue, GRA", "Kaduna, Kaduna State, Nigeria"],
+    lines: ["Plot 283621, Road B, Beside MPH Estate", "Millennium City, Kaduna, Nigeria"],
   },
   {
     icon: <Phone size={24} className="text-accent" />,
-    title: "Phone Numbers",
-    lines: ["+234 (0) 800 123 4567", "+234 (0) 800 123 4568"],
+    title: "Phone Number",
+    lines: ["+234 706 776 4310"],
   },
   {
     icon: <Mail size={24} className="text-accent" />,
-    title: "Email Addresses",
-    lines: ["admissions@girauschool.com", "info@girauschool.com"],
+    title: "Email Address",
+    lines: ["girauinternationalschool@gmail.com"],
   },
   {
     icon: <Clock size={24} className="text-accent" />,
@@ -109,9 +109,9 @@ export default function Contact() {
                     <MapPin size={36} className="text-primary" />
                   </div>
                   <h4 className="font-serif font-bold text-primary text-xl mb-2">Girau International School</h4>
-                  <p className="text-gray-500 text-sm mb-6">123 Education Avenue, GRA, Kaduna</p>
+                  <p className="text-gray-500 text-sm mb-6">Plot 283621, Road B, Beside MPH Estate, Millennium City, Kaduna</p>
                   <a
-                    href="https://maps.google.com"
+                    href="https://www.google.com/maps/search/Millennium+City+Kaduna+Nigeria"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-primary text-white px-6 py-3 text-sm font-bold uppercase tracking-widest hover:bg-primary/90 transition-colors"
@@ -132,7 +132,7 @@ export default function Contact() {
               <div className="mt-8 bg-primary text-white p-6">
                 <p className="text-sm font-bold uppercase tracking-widest text-accent mb-2">Getting Here</p>
                 <p className="text-white/80 text-sm leading-relaxed">
-                  We are located in the Government Reserved Area (GRA) of Kaduna, easily accessible from the city centre. Ample parking is available on site. We are 5 minutes from the Kaduna State Secretariat.
+                  We are located in Millennium City, Kaduna — beside MPH Estate on Road B. The campus is easily accessible from the Kaduna city centre. Ample parking is available on site.
                 </p>
               </div>
             </motion.div>
