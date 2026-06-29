@@ -1,2 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /_next/
+Disallow: /api/
+
+Sitemap: https://girauinternationalschool.com/sitemap.xml
