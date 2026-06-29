@@ -1,5 +1,7 @@
+"use client";
+
 import { motion } from "framer-motion";
-import { Link } from "wouter";
+import Link from "next/link";
 import { MapPin, Phone, Mail, Clock, ChevronRight, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";

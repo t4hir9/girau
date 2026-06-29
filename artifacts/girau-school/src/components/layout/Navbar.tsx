@@ -1,11 +1,14 @@
-import { Link, useLocation } from "wouter";
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 export function Navbar() {
-  const [location] = useLocation();
+  const location = usePathname();
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -33,7 +36,6 @@ export function Navbar() {
         isScrolled ? "bg-primary text-white shadow-lg py-3" : "bg-transparent text-white py-5"
       }`}
     >
-      {/* If not scrolled and on home page, we might want a dark overlay, but for simplicity, we'll keep the text white assuming hero is dark */}
       <div className="container mx-auto px-4 md:px-8">
         <div className="flex items-center justify-between">
           <Link href="/">
@@ -63,9 +65,11 @@ export function Navbar() {
                 </span>
               </Link>
             ))}
-            <Button className="bg-accent text-white hover:bg-accent/90 rounded-none px-6 py-5 font-bold uppercase tracking-widest text-xs ml-4">
-              Apply Now
-            </Button>
+            <Link href="/admissions">
+              <Button className="bg-accent text-white hover:bg-accent/90 rounded-none px-6 py-5 font-bold uppercase tracking-widest text-xs ml-4">
+                Apply Now
+              </Button>
+            </Link>
           </nav>
 
           {/* Mobile Menu Toggle */}
@@ -101,9 +105,11 @@ export function Navbar() {
                 </Link>
               ))}
               <div className="pt-6 pb-2">
-                <Button className="w-full bg-accent text-white hover:bg-accent/90 rounded-none py-6 font-bold uppercase tracking-widest text-sm">
-                  Apply Now
-                </Button>
+                <Link href="/admissions">
+                  <Button className="w-full bg-accent text-white hover:bg-accent/90 rounded-none py-6 font-bold uppercase tracking-widest text-sm">
+                    Apply Now
+                  </Button>
+                </Link>
               </div>
             </nav>
           </motion.div>

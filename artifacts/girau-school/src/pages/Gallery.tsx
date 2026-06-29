@@ -1,5 +1,7 @@
+"use client";
+
 import { motion, AnimatePresence } from "framer-motion";
-import { Link } from "wouter";
+import Link from "next/link";
 import { ChevronRight, X, ZoomIn } from "lucide-react";
 import { useState } from "react";
 

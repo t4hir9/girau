@@ -1,4 +1,4 @@
-import { Link } from "wouter";
+import Link from "next/link";
 import { MapPin, Phone, Mail, Facebook, Instagram } from "lucide-react";
 
 export function Footer() {
@@ -41,11 +41,11 @@ export function Footer() {
               <span className="absolute -bottom-2 left-0 w-1/2 h-0.5 bg-accent"></span>
             </h3>
             <ul className="space-y-3">
-              <li><Link href="/about"><span className="text-gray-300 hover:text-white hover:pl-2 transition-all cursor-pointer block">About Us</span></Link></li>
-              <li><Link href="/academics"><span className="text-gray-300 hover:text-white hover:pl-2 transition-all cursor-pointer block">Academics</span></Link></li>
-              <li><Link href="/admissions"><span className="text-gray-300 hover:text-white hover:pl-2 transition-all cursor-pointer block">Admissions</span></Link></li>
-              <li><Link href="/news"><span className="text-gray-300 hover:text-white hover:pl-2 transition-all cursor-pointer block">News & Events</span></Link></li>
-              <li><Link href="/gallery"><span className="text-gray-300 hover:text-white hover:pl-2 transition-all cursor-pointer block">Gallery</span></Link></li>
+              <li><Link href="/about" className="text-gray-300 hover:text-white hover:pl-2 transition-all block">About Us</Link></li>
+              <li><Link href="/academics" className="text-gray-300 hover:text-white hover:pl-2 transition-all block">Academics</Link></li>
+              <li><Link href="/admissions" className="text-gray-300 hover:text-white hover:pl-2 transition-all block">Admissions</Link></li>
+              <li><Link href="/news" className="text-gray-300 hover:text-white hover:pl-2 transition-all block">News & Events</Link></li>
+              <li><Link href="/gallery" className="text-gray-300 hover:text-white hover:pl-2 transition-all block">Gallery</Link></li>
             </ul>
           </div>
 
@@ -56,10 +56,10 @@ export function Footer() {
               <span className="absolute -bottom-2 left-0 w-1/2 h-0.5 bg-accent"></span>
             </h3>
             <ul className="space-y-3">
-              <li><Link href="/academics"><span className="text-gray-300 hover:text-white hover:pl-2 transition-all cursor-pointer block">Nursery School</span></Link></li>
-              <li><Link href="/academics"><span className="text-gray-300 hover:text-white hover:pl-2 transition-all cursor-pointer block">Primary School</span></Link></li>
-              <li><Link href="/academics"><span className="text-gray-300 hover:text-white hover:pl-2 transition-all cursor-pointer block">Secondary School</span></Link></li>
-              <li><Link href="/academics"><span className="text-gray-300 hover:text-white hover:pl-2 transition-all cursor-pointer block">Extracurricular</span></Link></li>
+              <li><Link href="/academics" className="text-gray-300 hover:text-white hover:pl-2 transition-all block">Nursery School</Link></li>
+              <li><Link href="/academics" className="text-gray-300 hover:text-white hover:pl-2 transition-all block">Primary School</Link></li>
+              <li><Link href="/academics" className="text-gray-300 hover:text-white hover:pl-2 transition-all block">Secondary School</Link></li>
+              <li><Link href="/academics" className="text-gray-300 hover:text-white hover:pl-2 transition-all block">Extracurricular</Link></li>
             </ul>
           </div>
 
