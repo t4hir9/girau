@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "G8qHIJBqL5qlYWchI10Hi"
@@ -48,3 +47,9 @@ id = "vqS2FjlN_c3mKDo0bLWgP"
 uri = "file://artifacts/girau-school/public/images/library.png"
 type = "image"
 title = "Library studying"
+
+[[outputs]]
+id = "mw9Lpc0Qb4Aiy5hQLYtzQ"
+uri = "file://girau-photo-shotlist.pdf"
+type = "pdf"
+title = "Girau International School — Photography Shot List"
