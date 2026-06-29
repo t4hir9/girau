@@ -1,0 +1,50 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "G8qHIJBqL5qlYWchI10Hi"
+uri = "file://artifacts/girau-school/public/images/hero.png"
+type = "image"
+title = "Prestigious school building and students"
+
+[[generated]]
+id = "nGu7ZPbPJtZCEAh-WvHzJ"
+uri = "file://artifacts/girau-school/public/images/principal.png"
+type = "image"
+title = "Principal in office"
+
+[[generated]]
+id = "l6pjhQR0erpT4wuxneKJG"
+uri = "file://artifacts/girau-school/public/images/nursery.png"
+type = "image"
+title = "Nursery kids playing"
+
+[[generated]]
+id = "uZu15JxM-ke4z9dxyglQH"
+uri = "file://artifacts/girau-school/public/images/primary.png"
+type = "image"
+title = "Primary students learning"
+
+[[generated]]
+id = "XF79o_BW9OgX45mJ4W-UN"
+uri = "file://artifacts/girau-school/public/images/science-lab.png"
+type = "image"
+title = "Secondary science lab"
+
+[[generated]]
+id = "JXY8fja2D2JgJlveCKLEX"
+uri = "file://artifacts/girau-school/public/images/sports.png"
+type = "image"
+title = "Students playing sports"
+
+[[generated]]
+id = "XMieOqhpiCeeKMCgI08DN"
+uri = "file://artifacts/girau-school/public/images/graduation.png"
+type = "image"
+title = "Graduation ceremony"
+
+[[generated]]
+id = "vqS2FjlN_c3mKDo0bLWgP"
+uri = "file://artifacts/girau-school/public/images/library.png"
+type = "image"
+title = "Library studying"
