@@ -1,0 +1,40 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        { "slug": "primary", "color": "#102a58", "name": "Primary" },
+        { "slug": "accent", "color": "#c41e3a", "name": "Accent" },
+        { "slug": "background", "color": "#f8fafc", "name": "Background" },
+        { "slug": "surface", "color": "#ffffff", "name": "Surface" },
+        { "slug": "muted", "color": "#475569", "name": "Muted" }
+      ],
+      "custom": true
+    },
+    "spacing": {
+      "customPadding": true,
+      "units": ["px", "%", "em", "rem"]
+    },
+    "typography": {
+      "fontFamilies": [
+        { "fontFamily": "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial" , "name": "Inter", "slug": "inter"},
+        { "fontFamily": "Playfair Display, serif", "name": "Playfair Display", "slug": "playfair"}
+      ]
+    },
+    "layout": {
+      "contentSize": "1180px",
+      "wideSize": "1400px"
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--bg, #f8fafc)",
+      "text": "var(--text, #0f172a)"
+    },
+    "typography": {
+      "fontFamily": "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial"
+    }
+  }
+}
